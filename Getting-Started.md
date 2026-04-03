@@ -10,8 +10,9 @@ Download them once.
 ```bash
 ## Download the transformer models (MiniLM + BERT‑NER)
 node node_modules/@intflows/genkit-guard/scripts/download-model.js
-Models are cached locally and reused across runs.
+
 ```
+Models are cached locally and reused across runs.
 
 ## Quick Start
 
