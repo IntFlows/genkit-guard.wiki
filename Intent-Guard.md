@@ -1,7 +1,6 @@
-# Intent Guard
-The intent guard ensures that user prompts match an allowed intent category.
-
 ## Overview
+
+The intent guard ensures that user prompts match an allowed intent category.
 
 The package divide intent parsing into two functions:
 
