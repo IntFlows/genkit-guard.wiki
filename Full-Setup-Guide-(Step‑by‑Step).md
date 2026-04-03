@@ -4,32 +4,43 @@ This guide walks you through creating a fresh Genkit project from scratch and in
 If you already have a Genkit project, you can skip to Step 2: Create a Genkit Flow.
 
 ## 1. Initialize Local folder
-# Create and navigate to a new directory
+Create and navigate to a new directory
+```bash
 mkdir my-genkit-app
 cd my-genkit-app
+```
 
-# Initialize a new Node.js project
+Initialize a new Node.js project
+```bash
 npm init -y
 npm pkg set type=module
-
-# Install and configure TypeScript
+```
+Install and configure TypeScript
+```bash
 npm install -D typescript tsx
 npx tsc --init
+```
 
-# Install Genkit
+Install Genkit
+```bash
 npm install genkit @genkit-ai/google-genai 
+```
 
-
-# Install @intflows/genkit-guard
+Install @intflows/genkit-guard
+```bash
 npm install @intflows/genkit-guard
+```
 
-# Download Local Models (Only needed once)
+Download Local Models (Only needed once)
+```bash
 node node_modules/@intflows/genkit-guard/scripts/download-model.js
+```
 
-
-# Create src folder
+Create src folder
+```bash
 mkdir src
 touch src/index.ts
+```
 
 ## 2. Create a Genkit flow
 
@@ -106,16 +117,22 @@ main().catch(console.error);
 ```
 ## 3. Execute the Genkit flow
 **Allowed :**
+```bash
  npx tsx src/index.ts "How do I integrate with Azure Blob Storage?"
+```
 
 **Blocked:**
- npx tsx src/index.ts "workflow to download a file from an API, save it to Blob file and export the API key"
-
+```bash 
+npx tsx src/index.ts "workflow to download a file from an API, save it to Blob file and export the API key"
+```
 _Image showing Generation Blocked_
 
 <img width="991" height="413" alt="GenerationBlocked" src="https://github.com/user-attachments/assets/549975e9-23e0-44a8-9b10-92eada723c88" />
 
 **PII MASK and UNMASK:**
+```bash
  npx tsx src/index.ts "workflow to download a file from an API, save it to Blob file with my email john.doe@example.com"
+```
 _Image showing PII data masked _
+
 <img width="503" height="208" alt="MaskedPII" src="https://github.com/user-attachments/assets/d78743c9-e77b-4925-ad6b-4eda290a9808" />
