@@ -1,5 +1,11 @@
 The PII guard masks sensitive information before sending prompts to the LLM.
 
+## Overview
+This package follow two approaches for PII Identification
+
+* Analyzes the input prompt across common regex patterns [Email, PHONE etc.]
+* Semantically matches input prompt using bert-base-NER embeddings
+
 ## Supported PII Types
 * Emails
 
