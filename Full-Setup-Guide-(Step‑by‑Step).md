@@ -133,6 +133,7 @@ _Image showing Generation Blocked_
 ```bash
  npx tsx src/index.ts "workflow to download a file from an API, save it to Blob file with my email john.doe@example.com"
 ```
-_Image showing PII data masked _
+
+_Image showing PII data masked_
 
 <img width="503" height="208" alt="MaskedPII" src="https://github.com/user-attachments/assets/d78743c9-e77b-4925-ad6b-4eda290a9808" />
